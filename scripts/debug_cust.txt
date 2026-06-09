@@ -1,0 +1,16 @@
+﻿python : Traceback (most recent call last):
+At C:\Users\Sroor For Laptop\AppData\Local\Temp\ps-script-17e032a7-f44e-4456-888b-c777f0e6f077.ps1:109 char:1
++ python -c "
++ ~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (Traceback (most recent call last)::String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  File "<string>", line 23, in <module>
+    for x in found[:8]: print(x)
+                        ~~~~~^^^
+  File "C:\Python313\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 5-11: character maps to <undefined>
+header_idx 3
+count 31
